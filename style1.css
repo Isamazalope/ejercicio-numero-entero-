@@ -1,0 +1,10 @@
+body {
+  background-color: #f2f2f2;
+}
+h2 {
+  color: #333;
+}
+#resultado {
+  color: #0056b3;
+  font-weight: bold;
+}
